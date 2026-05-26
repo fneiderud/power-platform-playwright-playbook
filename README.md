@@ -46,7 +46,7 @@ The whole point of sprint 1 isn't to test everything - it's to ship **one test, 
 
 ## What's in this repo (the two artifacts)
 
-### MFA approach ['mfa-approach.md'](./mfa-approach.md)
+### MFA approach ['mfa-auth-fix.md'](./mfa-auth-fix.md)
 
 PPPT handles authentication well - storage state acquisition, dual-domain support and all. But I experienced that MFA-login wasn't handled very well.
 And I am not a fan of storing test user passwords in clear text, not even in local .env files.

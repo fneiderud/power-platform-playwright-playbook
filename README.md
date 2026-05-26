@@ -32,15 +32,15 @@ Three sentences. One ticket. That's how you get to Monday afternoon with a test 
 
 Once the ticket is accepted, here's what the sprint looks like.
 
-1. **Day 1 - Setup & get one test case running** Clone the [Power Platform Playwright samples repo](https://github.com/microsoft/power-platform-playwright-samples), configure for your TEST environment, and acquire storage state for your test user via an interactive login. See the official [Get Started guide](https://learn.microsoft.com/en-us/power-platform/developer/playwright-samples/get-started) for the exact commands.
+* **Day 1 - Setup & get one test case running** Clone the [Power Platform Playwright samples repo](https://github.com/microsoft/power-platform-playwright-samples), configure for your TEST environment, and acquire storage state for your test user via an interactive login. See the official [Get Started guide](https://learn.microsoft.com/en-us/power-platform/developer/playwright-samples/get-started) for the exact commands.
 
-2. **Day 2 - Write the seeding case first.** The first thing in your suite isn't a test. It's the script that creates the records your scenarios will need. **This is what makes the test suite own its own world.** Tests that assume data fail when data drifts; tests that create their own data don't. This is the architectural shift that PPPT finally makes affordable.
+* **Day 2 - Write the seeding case first.** The first thing in your suite isn't a test. It's the script that creates the records your scenarios will need. **This is what makes the test suite own its own world.** Tests that assume data fail when data drifts; tests that create their own data don't. This is the architectural shift that PPPT finally makes affordable.
 
-3. **Day 3-4 - One critical flow.** Pick _one_ business-critical flow. Not the easiest one - pick the one that bleeds when it breaks. Write the behavioural test against the seeded data. Use the [Playwright MCP server](https://learn.microsoft.com/en-us/power-platform/developer/playwright-samples/ai-mcp) for AI-assisted authoring (works with GitHub Copilot, Claude Code, and Cursor).
+* **Day 3-4 - One critical flow.** Pick _one_ business-critical flow. Not the easiest one - pick the one that bleeds when it breaks. Write the behavioural test against the seeded data. Use the [Playwright MCP server](https://learn.microsoft.com/en-us/power-platform/developer/playwright-samples/ai-mcp) for AI-assisted authoring (works with GitHub Copilot, Claude Code, and Cursor).
 
-4. **Day 5 / End of sprint - wire to CI on PR.** One test, running on every pull request, visible to the team. A working sample pipeline is available in the official MS repo. When you push your clone it will actually try to run directly. Make sure to configure the necessary environment variables to make it succeed.
+* **Day 5 / End of sprint - wire to CI on PR.** One test, running on every pull request, visible to the team. A working sample pipeline is available in the official MS repo. When you push your clone it will actually try to run directly. Make sure to configure the necessary environment variables to make it succeed.
 
-5. **Next sprint planning - demo at retro.** Use the three sentences above. Get ticket two.
+* **Next sprint planning - demo at retro.** Use the three sentences above. Get ticket two.
 
 The whole point of sprint 1 isn't to test everything - it's to ship **one test, on CI, by Friday**, with a story you can repeat next sprint. That's the only goal.
 
